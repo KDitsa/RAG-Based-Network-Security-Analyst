@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+artifacts/*.joblib
+artifacts/*.json
+.pytest_cache/
+
+# Generated data
+data/raw/
+data/processed/
+
+# Trained model artifacts
+artifacts/
+
+# Local test outputs
+sentinel_dashboard_test.csv
