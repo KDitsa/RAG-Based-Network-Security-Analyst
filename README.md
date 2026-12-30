@@ -1,4 +1,4 @@
-# Sentinel — RAG-Based Autonomous Network Security Analyst
+# Sentinel — RAG-Based Network Security Analyst
 
 Sentinel is an integrated network security investigation system that combines machine-learning intrusion detection, anomaly detection, Retrieval-Augmented Generation (RAG), IP-based flow correlation, and automated investigation reporting.
 
